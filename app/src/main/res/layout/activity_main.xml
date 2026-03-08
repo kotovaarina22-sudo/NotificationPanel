@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <!-- Заголовок -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Панель уведомлений"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Текстовое поле "Информация" -->
+    <TextView
+        android:id="@+id/infoText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дополнительная информация"
+        android:textSize="14sp"
+        android:textColor="#455A64"
+        android:layout_below="@id/titleText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp" />
+
+    <!-- Серый индикатор (ВЕРХНЯЯ ПОЛОСКА - темнее, с расстоянием) -->
+    <View
+        android:id="@+id/grayIndicatorTop"
+        android:layout_width="150dp"
+        android:layout_height="10dp"
+        android:background="#555555"
+        android:layout_below="@id/infoText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+
+    <!-- Желтая кнопка (центр) -->
+    <Button
+        android:id="@+id/yellowButton"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:text="Центр"
+        android:textSize="18sp"
+        android:backgroundTint="#FFC107"
+        android:layout_below="@id/grayIndicatorTop"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- Серый индикатор (НИЖНЯЯ ПОЛОСКА - светлее, накладывается) -->
+    <View
+        android:id="@+id/grayIndicatorBottom"
+        android:layout_width="150dp"
+        android:layout_height="10dp"
+        android:background="#9E9E9E"
+        android:layout_below="@id/yellowButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-15dp" />
+
+    <!-- Зеленая кнопка -->
+    <Button
+        android:id="@+id/greenButton"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:text="Скрыть/Показать"
+        android:textSize="14sp"
+        android:backgroundTint="#4CAF50"
+        android:layout_below="@id/grayIndicatorBottom"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+
+    <!-- Текстовое поле статуса -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Статус:  Выкл"
+        android:textSize="16sp"
+        android:layout_toLeftOf="@id/greenButton"
+        android:layout_alignTop="@id/greenButton"
+        android:layout_alignBottom="@id/greenButton"
+        android:layout_marginRight="20dp"
+        android:gravity="center_vertical" />
+
+    <!-- Сообщение -->
+    <TextView
+        android:id="@+id/messageText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Нажмите любую кнопку"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:layout_below="@id/greenButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Красная кнопка (левый нижний угол) -->
+    <Button
+        android:id="@+id/redButton"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="Красный"
+        android:textSize="14sp"
+        android:backgroundTint="#F44336"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginLeft="16dp" />
+
+    <!-- Синяя кнопка (правый нижний угол) -->
+    <Button
+        android:id="@+id/blueButton"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="Синий"
+        android:textSize="14sp"
+        android:backgroundTint="#2196F3"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginRight="16dp" />
+
+    <!-- Оранжевая кнопка (над красной, левая сторона) -->
+    <Button
+        android:id="@+id/orangeButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="Оранж"
+        android:textSize="14sp"
+        android:backgroundTint="#FF9800"
+        android:layout_above="@id/redButton"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="16dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Фиолетовая кнопка (над синей, правая сторона) -->
+    <Button
+        android:id="@+id/purpleButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="Фиол"
+        android:textSize="14sp"
+        android:backgroundTint="#9C27B0"
+        android:layout_above="@id/blueButton"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="10dp" />
+
+</RelativeLayout>
